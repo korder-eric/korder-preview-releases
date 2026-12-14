@@ -1,15 +1,15 @@
 {
-  "version": "0.47.4",
-  "notes": "KOrder 0.47.4",
-  "pub_date": "2026-12-05T17:57:44.822Z",
+  "version": "0.60.0",
+  "notes": "KOrder 0.60.0",
+  "pub_date": "2026-12-14T18:06:59.624Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWitUaXhZdStYZDNObFZwSXdkOUdIOHdHV0lQeUxQcG1FcG9mRVBxYU94SHhpQ3NMNkxyQ00vWUJZL2w2YkNZTTFPTTkyTCtnZW9jNllYcWZFYldKbmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkzNDQyCWZpbGU6S09yZGVyIFByZXZpZXdfMC40Ny40X3g2NC1zZXR1cC5leGUKTzJYbVdhMTdsWkNGU3VPS0prUW1SQXY3YVJEc1lPdWl1WWplVXJBbTFtL1dmcFh5cjZkaUtOdDF2d1ZIUWh0Mmd3UGNCc3N3NjlLWXhiTGxueUdJQkE9PQo=",
-      "url": "https://github.com/korder-eric/korder-preview-releases/releases/download/korder-v0.47.4/KOrder.Preview_0.47.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWi8xWXNMRWlHVEJ3Uk1oUDNBU3NDRzl1djdZRktCd3QvcjVKUGFEaU12QUJjdXJITWNKcVRRZzN3dHhkbHpKb1N3cFlPUXFRNXlhTGZySENoTVRHVkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjcxNTI4CWZpbGU6S09yZGVyIFByZXZpZXdfMC42MC4wX3g2NC1zZXR1cC5leGUKcTZjb24vejZLbm4rVUx0MUVDUG1LV1ZpeTV3cDhKcEp4eVhzWFhiZ0w0dFEzTmRmdm5ETzJMcHE4dnkvQys0NFRWT3owZHhGdVczQzhQbjByaGtQQkE9PQo=",
+      "url": "https://github.com/korder-eric/korder-preview-releases/releases/download/korder-v0.60.0/KOrder.Preview_0.60.0_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWnd4bXJRYlNnOUx2RTFGeXc5MWk5cFlISVRTVW93TFdaTXVka2VIZHorVWFZcnI1azVvSUZZNHpoV2dNb3ZYR2VhYjlCTlZLZVdnOHVaWENnRnRiMHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkzMTU3CWZpbGU6S09yZGVyIFByZXZpZXdfMC40Ny40X2FybTY0LXNldHVwLmV4ZQpjeXB6RnRRV3ZwMG4zdXM0UG5GZzVtTU1ub0JOakU5SnFyQ1dCY2RjT1pwaUhwUDFGdmRscy9zM005NVVrL0ZzRDdOVGlFTzArYURrZjIvM2F3T0dDZz09Cg==",
-      "url": "https://github.com/korder-eric/korder-preview-releases/releases/download/korder-v0.47.4/KOrder.Preview_0.47.4_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWitqUlo0QUhoUzZnMEs0aDNUVDkvdGMvVm5EYVVCNklXSDJxRERwQjBjaXUxbXBJMVVGQ203UTZhVDVWN3d2bTFDakhSRHpKNFlHa2pXNWNOdFdMandvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjcxNDU0CWZpbGU6S09yZGVyIFByZXZpZXdfMC42MC4wX2FybTY0LXNldHVwLmV4ZQpBOHROR2g2ZVJ2L01HMkpGdlAxdWw1R3RsYVRhaTJ6akhHazByWmFzVWFuZ3Q2Sk5vSEljMEVhMnNEN1E2YTdFUm55YkFHUk9Pa1dIZE41cW5QbUlBUT09Cg==",
+      "url": "https://github.com/korder-eric/korder-preview-releases/releases/download/korder-v0.60.0/KOrder.Preview_0.60.0_arm64-setup.exe"
     }
   }
 }
